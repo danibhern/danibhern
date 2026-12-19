@@ -4,7 +4,8 @@
 -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=121212&height=200&section=header&text=Daniela&fontSize=60&fontColor=FAFAFA&fontAlignY=38&desc=Full%20Stack%20%26%20Cloud%20Native%20Developer&descSize=22&descAlignY=58&descColor=FBBF24" alt="Banner Daniela — Full Stack & Cloud Native Developer" />
+  <h1>Daniela Barrera</h1>
+  <p><strong>Developer</strong> · Ingeniería en Informática (Duoc UC)</p>
 </div>
 
 <br/>
