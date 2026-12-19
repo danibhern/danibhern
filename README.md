@@ -11,7 +11,7 @@
 <br/>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/danibhern">
+  <a href="https://www.linkedin.com/in/daniela-barrera-hernández-a14253456">
     <img src="https://img.shields.io/badge/LinkedIn-1C1917?style=for-the-badge&logo=linkedin&logoColor=D97706" alt="LinkedIn" />
   </a>
   <a href="mailto:dan.barrerah@duocuc.cl">
