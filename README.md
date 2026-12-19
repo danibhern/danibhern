@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=121212&height=200&section=header&text=Daniel&fontSize=60&fontColor=FAFAFA&fontAlignY=38&desc=Full%20Stack%20%26%20Cloud%20Native%20Developer&descSize=22&descAlignY=58&descColor=FBBF24" alt="Banner Daniel — Full Stack & Cloud Native Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=121212&height=200&section=header&text=Daniela&fontSize=60&fontColor=FAFAFA&fontAlignY=38&desc=Full%20Stack%20%26%20Cloud%20Native%20Developer&descSize=22&descAlignY=58&descColor=FBBF24" alt="Banner Daniela — Full Stack & Cloud Native Developer" />
 </div>
 
 <br/>
@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/danibhern">
     <img src="https://img.shields.io/badge/LinkedIn-1C1917?style=for-the-badge&logo=linkedin&logoColor=D97706" alt="LinkedIn" />
   </a>
-  <a href="mailto:daniel.barrera.hernandez@example.com">
+  <a href="mailto:dan.barrerah@duocuc.cl">
     <img src="https://img.shields.io/badge/Email-1C1917?style=for-the-badge&logo=gmail&logoColor=D97706" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Chile%20%F0%9F%87%A8%F0%9F%87%B1-1C1917?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNEOTc3MDYiIHN0cm9rZS13aWR0aD0iMiI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMTIgMmExMCAxMCAwIDAgMCAxMCAxMCIvPjwvc3ZnPg==" alt="Ubicación Chile" />
@@ -25,7 +25,7 @@
 
 ## 01 · Perfil Profesional
 
-Estudiante de **Ingeniería en Informática** en **Duoc UC** (quinto semestre), especializada en desarrollo **Full Stack** y arquitectura **Cloud Native**. Construyo aplicaciones con **Java**, **Kotlin**, **React** y **Spring Boot**, y diseño ecosistemas de microservicios con mensajería asíncrona (**Apache Kafka**), autenticación (**JWT**, **Microsoft Entra ID**) y despliegue en **AWS** (Lambda, DynamoDB, ECR, EC2). Mi experiencia abarca desde el frontend móvil (**Jetpack Compose**) hasta pipelines **CI/CD** con GitHub Actions y Docker.
+Hola! Soy Estudiante de **Ingeniería en Informática** en **Duoc UC** (sexto semestre), especializándome en Desarrollo de **Software**. Construyo aplicaciones con **Java**, **Kotlin**, **React** y **Spring Boot**, y diseño ecosistemas de microservicios con mensajería asíncrona (**Apache Kafka**), autenticación (**JWT**, **Microsoft Entra ID**) y despliegue en **AWS** (Lambda, DynamoDB, ECR, EC2). Mi experiencia abarca desde el frontend móvil (**Jetpack Compose**) hasta pipelines **CI/CD** con GitHub Actions y Docker.
 
 ---
 
